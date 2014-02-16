@@ -1,0 +1,1 @@
+Welcome to the SteamCraft2 wiki!
