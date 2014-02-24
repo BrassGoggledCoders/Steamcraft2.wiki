@@ -1,0 +1,1 @@
+The Leg braces use pneumatics to reduce fall damage. 
