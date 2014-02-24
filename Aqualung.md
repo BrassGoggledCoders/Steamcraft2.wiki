@@ -1,0 +1,1 @@
+The Aqualung is an underwater breathing device, which refills your air meter when it empties. It can do this indefinitely until the capacity (durability) of the aqualung is depleted.
