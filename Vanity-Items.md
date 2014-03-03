@@ -15,6 +15,7 @@ Items planned:
 Headgear slot:
 
 * Monocle (Left and Right variants)
+* Respirator
 
 Jacket slot:
 
