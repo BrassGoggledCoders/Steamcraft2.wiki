@@ -1,0 +1,34 @@
+The vanity item system is a set of new slots for clothing and other miscellaneous items of apparel, such as hats and watches. The items will render under armour.
+
+It will have a GUI that defaults to V, and looks like this:
+//TODO: Insert picture here.
+
+Items planned:
+
+ Hat slot:
+* Top Hat
+* Bowler?
+* Trilby
+ Headgear slot:
+
+* Monocle (Left and Right variants)
+ Jacket slot:
+
+* Suit Jacket
+* Waistcoat
+ Trousers slot:
+
+* Suit Leggings
+ Boots slot:
+
+* Black 'smart shoes'
+ Watch slot:
+
+* Brass watch
+* Gold watch
+ Toolbelt slot:
+
+* Toolbelt...
+(there may be different kinds of toolbelts in the future, hence the dedicated slot)
+
+There also may be a few slots dedicated to storing canisters of steam. This functionality may also be extended to toolbelts.
