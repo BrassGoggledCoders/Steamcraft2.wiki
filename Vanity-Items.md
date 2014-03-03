@@ -7,7 +7,7 @@ Items planned:
 
  Hat slot:
 * Top Hat
-* Bowler?
+* Bowler? (may be rather difficult with blocky rendering!
 * Trilby
 * Indiana Jones style hat
 * Hat with goggles on
