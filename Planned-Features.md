@@ -11,11 +11,12 @@ This page contains the features and changes planned for future versions of the m
 **Planned features:**
 ***
 * Dusts, nuggets and plates for all of the metals + iron and gold.
+* More utility armours, like pneumatic boots, which increase jump height and perhaps a Jetpack.
 * Pistol variants of the current guns
 * Clockwork weapons
 * Cannon
 * Observatory features, such as a fancy telescope.
-* Automata - hopefully to be modular. Two tiers: Pretty much equivalent of Thaumcraft Golems, although with extras such as a 'Clockwork Assassin' which can be set to hunt down a specific player and kill them, before self destructing (if PVP is enabled!).
+* Automata - hopefully to be modular. Two tiers: Clockwork, which is passive, but not that efficient, and Steam-Powered, which must be fed coal and water, or steam directly from a canister, to function. Pretty much  a larger, Steampunk equivalent of Thaumcraft Golems, although with extras such as a 'Clockwork Assassin' which can be set to hunt down a specific player and kill them, before self destructing (if PVP is enabled!).
 * Brass Plaques (like signs, but letters appear engraved)
 * Bombs (Explosive, Incendiary, Nuclear and Chemical)
 * Clockwork Timebomb, with adjustable fuse.
