@@ -1,6 +1,6 @@
 SteamCraft2
 ===========
-Welcome to the SteamCraft2 wiki! SteamCraft2 is a reboot of the SteamCraft mod, originally made by Proloe. It aims to extend Minecraft by adding post-apocalyptic, retro-futuristic blocks/items.
+Welcome to the SteamCraft2 wiki! SteamCraft2 is a reboot of the SteamCraft mod, originally made by Proloe. Other than the name, and a few of the original SteamCraft features and ideas, the mod has an entirely new take on all things steamy. It aims to extend Minecraft by adding post-apocalyptic, retro-futuristic blocks/items.
 
 Blocks
 ======
