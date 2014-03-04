@@ -3,6 +3,7 @@ This page contains the features and changes planned for future versions of the m
 **Planned Changes:**
 ***
 * Make more use of metadata, for things such as metal blocks, and ingots.
+* Change the colour of the ray gun's beam to be green, to match the item texture.
 
 **Features in progress:**
 ***
