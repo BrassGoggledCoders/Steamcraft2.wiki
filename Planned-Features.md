@@ -7,6 +7,8 @@ This page contains the features and changes planned for future versions of the m
 * Possibly make the lightning rod's texture/model less busy.
 * Rename obsidian slate tiles to obsidian tiles, to prevent confusion with planned slate.
 * Change unlocalized names to use camelCase to consistent with 'codenames'
+* Register metal blocks, ingots, plates, nuggets etc. in ore dictionary.
+* Register canisters in ore dictionary (canisterSteam, canisterEmpty etc.)
 
 **Features in progress:**
 ***
