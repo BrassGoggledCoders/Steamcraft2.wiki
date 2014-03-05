@@ -1,6 +1,7 @@
 The vanity item system is a set of new slots for clothing and other miscellaneous items of apparel, similar to Terraria, such as hats and watches. It is currently planned that the items will render under armour, with the exception of hats.
 
 It will have a GUI that defaults to V, and looks like this:
+
 //TODO: Insert picture here.
 
 Items planned:
@@ -16,11 +17,14 @@ Headgear slot:
 
 * Monocle (Left and Right variants)
 * Respirator
+* Cigars, cigarettes and pipes (will have durability that reduces while in head slot - cigars and cigarettes will disappear when durability is reduced, pipes can be crafted with tobacco to refill the durability.
 
 Jacket slot:
 
 * Suit Jacket
 * Waistcoat
+* Blouse
+* Corset? ( I don't know much about steampunk vanity items for girls!!)
 
 Trousers slot:
 
@@ -38,6 +42,12 @@ Watch slot:
 Toolbelt slot:
 
 * Toolbelt...
+
+Cape slot: (N.B. Rendering of these capes will be overridden by Mojang or Mod capes, such as the ones we are adding for donors/devs)
+
+* Plain leather cape
+* Red cape
+* Metallic cape?
 
 (there may be different kinds of toolbelts in the future, hence the dedicated slot)
 
