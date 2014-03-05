@@ -9,6 +9,7 @@ This page contains the features and changes planned for future versions of the m
 * Change unlocalized names to use camelCase to consistent with 'codenames'
 * Register metal blocks, ingots, plates, nuggets etc. in ore dictionary.
 * Register canisters in ore dictionary (canisterSteam, canisterEmpty etc.)
+* Change more things into multiblocks, because I like multiblocks. Plus a entire nuclear furnace fitting into a 1mx1mx1m square seems silly.
 
 **Features in progress:**
 ***
@@ -22,6 +23,8 @@ This page contains the features and changes planned for future versions of the m
 * More utility armours, like pneumatic boots, which increase jump height and perhaps a Jetpack.
 * Pistol variants of the current guns
 * Clockwork weapons, such as a clockwork pistol, rifle and a rapid fire weapon, similar to Terrari's minishark.
+* Copper liquid pipes and tanks, with 'gauge pipes' that allow you to see the liquid inside.
+* Smog, which calls randomDisplayTick and has a 60% chance to dissipate, and a 40% chance to spread.
 * Steampunk gatling turret!
 * Telsa coils, which can be used for wireless power transmission, and as a trap.
 * Things in Jars, such as organs and fluids. Also possibly insulated jars, which can store the lightning from a lightning rod, similar to Factorization's Leyden jar (and a lightning gun/electrified sword which use these jars as ammunition)
@@ -57,7 +60,7 @@ This page contains the features and changes planned for future versions of the m
 * Scalded Lands biome - land of hot mud, full of crash airships and wrecks of steam tanks. Some parts may still be salvageable.
 * Jungle Cutter - Indian Jones style tree clearing machine
 * Vault hatches (like trapdoors) and doors. Possibly will only be opened by hand, not redstone (opposite of iron doors)
-* Cage style lights, similar to Redpower/ProjectRed
+* Cage style lights, similar to Redpower/ProjectRed.
 * Dense Jungle biome - specifically to make the Jungle Cutter fun! Area of very dense jungle. 
 
 TODO: Add the contents of MrArcane's todo list to this page.
