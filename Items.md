@@ -5,6 +5,9 @@ Weaponry:
 * [Percussion Cap Musket] (www.github.com/BrassGoggledCoders/SteamCraft2/wiki/Percussion-Cap-Musket)
 
 Tools:
+* Wooden Drill (Max Charge: 20000, Tool Tier: 0 IC2 Battery Tier: 1)
+* Stone Drill (4000, 1, 1)
+* 
 
 Armour:
 * [Goggles] (www.github.com/BrassGoggledCoders/SteamCraft2/wiki/Goggles)
