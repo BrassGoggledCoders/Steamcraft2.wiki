@@ -10,6 +10,8 @@ This page contains the features and changes planned for future versions of the m
 * Register metal blocks, ingots, plates, nuggets etc. in ore dictionary.
 * Register canisters in ore dictionary (canisterSteam, canisterEmpty etc.)
 * Change more things into multiblocks, because I like multiblocks. Plus a entire nuclear furnace fitting into a 1mx1mx1m square seems silly.
+* A 3D Model for drills
+* Possibly a 3D model for the guns/pistols.
 
 **Features in progress:**
 ***
@@ -29,6 +31,7 @@ This page contains the features and changes planned for future versions of the m
 * Telsa coils, which can be used for wireless power transmission, and as a trap.
 * Things in Jars, such as organs and fluids. Also possibly insulated jars, which can store the lightning from a lightning rod, similar to Factorization's Leyden jar (and a lightning gun/electrified sword which use these jars as ammunition)
 * Slate which spawns underground, in both blue and black variants. Can be made into tiles, slabs, stairs and bricks.
+* Thunderbird Mole like digging machines, which can dig both vertically and horizontally. Take a lot of steam power! 
 * Archimedes Cube - which can convert between all the power systems at a 10% loss, with different faces corresponding to different power systems.
 * Cannon
 * Minecart stuff: Clockwork Minecart, Golden Rail (Larklight style) and possibly a steam train like Railcraft.
