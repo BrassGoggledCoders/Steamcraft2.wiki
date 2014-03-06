@@ -18,7 +18,7 @@ This page contains the features and changes planned for future versions of the m
 * [Vanity Item System] (https://github.com/BrassGoggledCoders/SteamCraft2/wiki/Vanity-Items)
 * Drop hammer multiblock, which can crush ores to dust and flatten ingots into plates.
 
-**Planned features:**
+**Features planned for the near future/first release**
 ***
 * An actual Steam fluid.
 * Dusts, nuggets and plates for all of the metals + iron and gold.
@@ -27,10 +27,13 @@ This page contains the features and changes planned for future versions of the m
 * Clockwork weapons, such as a clockwork pistol, rifle and a rapid fire weapon, similar to Terrari's minishark.
 * Copper liquid pipes and tanks, with 'gauge pipes' that allow you to see the liquid inside.
 * Smog, which calls randomDisplayTick and has a 60% chance to dissipate, and a 40% chance to spread.
+* Slate which spawns underground, in both blue and black variants. Can be made into tiles, slabs, stairs and bricks.
+
+**Planned features:**
+***
 * Steampunk gatling turret!
 * Telsa coils, which can be used for wireless power transmission, and as a trap.
 * Things in Jars, such as organs and fluids. Also possibly insulated jars, which can store the lightning from a lightning rod, similar to Factorization's Leyden jar (and a lightning gun/electrified sword which use these jars as ammunition)
-* Slate which spawns underground, in both blue and black variants. Can be made into tiles, slabs, stairs and bricks.
 * Thunderbird Mole like digging machines, which can dig both vertically and horizontally. Take a lot of steam power! 
 * Archimedes Cube - which can convert between all the power systems at a 10% loss, with different faces corresponding to different power systems.
 * Cannon
