@@ -35,7 +35,7 @@ This page contains the features and changes planned for future versions of the m
 * Telsa coils, which can be used for wireless power transmission, and as a trap.
 * Things in Jars, such as organs and fluids. Also possibly insulated jars, which can store the lightning from a lightning rod, similar to Factorization's Leyden jar (and a lightning gun/electrified sword which use these jars as ammunition)
 * Thunderbird Mole like digging machines, which can dig both vertically and horizontally. Take a lot of steam power! 
-* Archimedes Cube - which can convert between all the power systems at a 10% loss, with different faces corresponding to different power systems.
+* Archimedes Cube - which can convert between all the power systems at a (by default) 10% loss, with different faces corresponding to different power systems.
 * Cannon
 * Minecart stuff: Clockwork Minecart, Golden Rail (Larklight style) and possibly a steam train like Railcraft.
 * Typewriters?
