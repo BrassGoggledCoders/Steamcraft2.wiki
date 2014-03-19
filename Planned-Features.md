@@ -72,3 +72,7 @@ This page contains the features and changes planned for future versions of the m
 TODO: Add the contents of MrArcane's todo list to this page.
 
 As you can see, we (especially warlordjones) have a silly amount of ideas.
+
+Planned Mod Compatiblity:
+***
+TE3 Induction Smelter support for making alloys.
