@@ -2,7 +2,6 @@ This page contains the features and changes planned for future versions of the m
 
 **Planned Changes:**
 ***
-* Make more use of metadata, for things such as metal blocks, and ingots.
 * Change the colour of the ray gun's beam to be green, to match the item texture.
 * Possibly make the lightning rod's texture/model less busy.
 * Rename obsidian slate tiles to obsidian tiles, to prevent confusion with planned slate.
@@ -17,20 +16,29 @@ This page contains the features and changes planned for future versions of the m
 ***
 * [Vanity Item System] (https://github.com/BrassGoggledCoders/SteamCraft2/wiki/Vanity-Items)
 * Drop hammer multiblock, which can crush ores to dust and flatten ingots into plates.
+* Cryogenics
 
-**Features planned for the near future/first release**
+**Features/Changes Planned for v1.0**
 ***
+* Texture Redo - WIP
 * An actual Steam fluid.
+* Ore Generation, with a config option
 * Dusts, nuggets and plates for all of the metals + iron and gold.
-* More utility armours, like pneumatic boots, which increase jump height and perhaps a Jetpack.
-* Pistol variants of the current guns
-* Clockwork weapons, such as a clockwork pistol, rifle and a rapid fire weapon, similar to Terrari's minishark.
-* Copper liquid pipes and tanks, with 'gauge pipes' that allow you to see the liquid inside.
-* Smog, which calls randomDisplayTick and has a 60% chance to dissipate, and a 40% chance to spread.
-* Slate which spawns underground, in both blue and black variants. Can be made into tiles, slabs, stairs and bricks.
+* Make the utility items into a modular system
+* Copper liquid pipes and tanks.
+* **Make current machines, and drop hammer functional**
+* Add recipes for all functional items
 
+**Features planned for the near future**
+***
+* Cast Iron Railing - basically cast iron bars
+* Slate which spawns underground, in both blue and black variants. Can be made into tiles, slabs, stairs and bricks.
+* 'Gauge pipes' that allow you to see the liquid inside.
+* Pistol variants of the current guns
+* Clockwork weapons, such as a clockwork pistol, rifle and a rapid fire weapon, similar to Terrara's minishark.
 **Planned features:**
 ***
+* Retrogen?
 * Steampunk gatling turret!
 * Telsa coils, which can be used for wireless power transmission, and as a trap.
 * Things in Jars, such as organs and fluids. Also possibly insulated jars, which can store the lightning from a lightning rod, similar to Factorization's Leyden jar (and a lightning gun/electrified sword which use these jars as ammunition)
