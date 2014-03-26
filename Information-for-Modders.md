@@ -1,19 +1,9 @@
 Ore Dictionary
 =================
-Ores:
-* Aluminium/Aluminum Ore - oreAluminum and oreAluminium
-* Copper Ore - oreCopper
-* Tin Ore - oreTin
-* Zinc Ore - oreZinc 
-Ingots
-* Aluminum/Aluminium Ingot - ingotAluminium/ingotAluminum
-* Copper Ingot - ingotCopper
-* Tin Igot - ingotTin
-* Zinc Ingot - ingotZinc
-* Cast Iron Ingot - ingotCastIron
-* Brass Ingot - ingotBrass
-* Bronze Ingot - ingotBronze
-* Steel Ingot - ingotSteel
+All Ores, Ingots, Metal Blocks, Nuggets, Plates and dusts are registered according to Ore Dictionary Conventions (typeMaterial, e.g. ingotIron). Please note Cast Iron is registered as ingotCastIron not ingotCastiron. Listed below are additional items registered in the Ore Dictionary:
+* 
+*
+* Nothing here, yet!
 
 API
 =================
