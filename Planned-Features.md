@@ -20,14 +20,7 @@ This page contains the features and changes planned for future versions of the m
 
 **Features/Changes Planned for v1.0**
 ***
-* Texture Redo - WIP
-* An actual Steam fluid.
-* Ore Generation, with a config option
-* Dusts, nuggets and plates for all of the metals + iron and gold.
-* Make the utility items into a modular system
-* Copper liquid pipes and tanks.
-* **Make current machines, and drop hammer functional**
-* Add recipes for all functional items
+* [v1] (https://github.com/BrassGoggledCoders/SteamCraft2/wiki/v1)
 
 **Features planned for the near future**
 ***
