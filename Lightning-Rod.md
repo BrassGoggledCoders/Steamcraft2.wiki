@@ -1,0 +1,1 @@
+The Lightning Rod is a block designed to capture and harness the energy of lightning. If lightning does indeed strike this block, massive amounts of energy (compatible with BC, IC2 energies) will be stored in its internal buffer. A planned feature for this block is a glowing effect when it is struck. There is currently not a crafting recipe available for this block.
