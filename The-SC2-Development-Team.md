@@ -1,7 +1,7 @@
 Programmers:
 ============
 - Surseance: leader(ish), programmer; speciality: uhhh...
-- warlordjones: author of the mod Steampunkery (which was merged into SC2), programmer; speciality: fancy items/vanity system
+- warlordjones: author of the mod Steampunkery (which was merged into SC2), programmer; speciality: fancy, items/vanity system and breaking things
 - decebaldecebal: programmer; speciality: tile entities, power systems, GUIs
 
 Texture-Artists/Modelers:
@@ -13,7 +13,7 @@ Texture-Artists/Modelers:
 Testers/Other:
 ==============
 - calebmanley: support
-- Rongmario: support, possible alpha/beta tester
+- Rongmario: support, possible alpha/beta tester (I had no time to commit, come on :P)
 - seanvanpelt2: alpha/beta tester
 
 ***
