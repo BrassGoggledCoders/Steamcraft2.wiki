@@ -1,1 +1,1 @@
-The Aqualung is an underwater breathing device, which refills your air meter when it empties. It can do this indefinitely until the capacity (durability) of the aqualung is depleted.
+The Aqualung is an underwater breathing device, which refills your air meter when it empties. It can do this indefinitely until the capacity (durability) of the aqualung is depleted. At some point, the durability of the Aqualung will be determined by the amount of compressed air canisters in your inventory. There is currently no recipe for the item at this time.
