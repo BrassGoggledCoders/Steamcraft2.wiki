@@ -4,26 +4,18 @@ Welcome to the official Steamcraft 2 wiki! Steamcraft 2 is the second iteration 
 
 An in-game guidebook for most, if not all, of the mod's content is being developed. For now, and after that point, this wiki will be updated and maintained as regularly as possible.
 
-***
-
 Blocks
 ------
 For information on the blocks contained in this mod, please visit: [Blocks](https://github.com/BrassGoggledCoders/SteamCraft2/wiki/Blocks)
-
-***
 
 Items
 -----
 For information on the items contained in this mod, please visit: [Items]
 (https://github.com/BrassGoggledCoders/SteamCraft2/wiki/Items)
 
-***
-
 Information (for Modders)
 -------------------------
 If you're a modder looking to add compatibility between your mod and ours, please visit: [Modder Information](https://github.com/BrassGoggledCoders/SteamCraft2/wiki/Information-for-Modders) 
-
-***
 
 Upcoming Features
 -----------------
