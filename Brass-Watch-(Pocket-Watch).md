@@ -1,0 +1,1 @@
+The pocket watch is a quaint item for fellow steampunkers. Upon right-click, a console message showing the real time and the Minecraft time will appear. There are currently no other uses for this item, but it is possible that this item will be used in future recipes and/or upgrades for armor pieces. There is no recipe for this item at the moment.
