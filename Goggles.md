@@ -1,3 +1,1 @@
-The Goggles are currently only a cosmetic item.
-
-Hint: Will be helpful in the future for _high altitude flying_ 
+The Goggles are an item to be worn during high-altitude flight conditions. In addition, its advanced technology allows the user to see more clearly underwater, in the dark, and in foggy surroundings. Quite possibly, a further, and yet to be revealed, extension/upgrade of the Goggles will be available.
