@@ -1,4 +1,3 @@
-
 ***
 
 Welcome to the official Steamcraft 2 wiki! Steamcraft 2 is the second iteration of Proloe's [Steamcraft](http://www.minecraftforum.net/topic/251532-181-steamcraft-source-code-releasedmlv054wip/) mod, which was discontinued back in Minecraft B1.8.1. Other than the name, and a few of the original Steamcraft features/ideas, the mod has an entirely new take on all things [steampunk](http://en.wikipedia.org/wiki/Steampunk). Its aim is to extend Minecraft by adding post-apocalyptic, retro-futuristic blocks/items for your (and our) enjoyment.
