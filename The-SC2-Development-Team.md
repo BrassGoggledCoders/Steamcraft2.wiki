@@ -1,8 +1,8 @@
 Programmers:
 ============
-- Surseance: leader(ish), programmer
-- warlordjones: author of the mod Steampunkery (which was merged into SC2), programmer
-- decebaldecebal: programmer
+- Surseance: leader(ish), programmer; speciality: uhhh...
+- warlordjones: author of the mod Steampunkery (which was merged into SC2), programmer; speciality: fancy items/vanity system
+- decebaldecebal: programmer; speciality: tile entities, power systems, GUIs
 
 Texture-Artists/Modelers
 ========================
@@ -15,5 +15,7 @@ Testers/Other:
 - calebmanley: support
 - Rongmario: support, possible alpha/beta tester
 - seanvanpelt2: alpha/beta tester
+
+***
 
 _If you would like to contribute to the mod, please contact me via email (jmaeatmon@gmail.com) or [Twitter](https://twitter.com/surseance)—this is your best chance of reaching me ASAP. You are always welcome to make a fork of the mod and submit a pull request of your features with a descriptive commit dialogue. Note that I will NOT approve every change if I, or the team, deem that it is not appropriate to the theme of the mod. Thank you._
