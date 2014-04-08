@@ -2,7 +2,7 @@ Programmers:
 ============
 - Surseance: leader(ish), programmer; speciality: uhhh...
 - warlordjones: author of the mod Steampunkery (which was merged into SC2), programmer; speciality: fancy, items/vanity system and breaking things
-- decebaldecebal: programmer; speciality: tile entities, power systems, GUIs
+- decebaldecebal: programmer; speciality: complicated tile entities, power systems, GUIs
 
 Texture-Artists/Modelers:
 =========================
