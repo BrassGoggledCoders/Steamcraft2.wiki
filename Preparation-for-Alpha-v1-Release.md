@@ -23,13 +23,9 @@ Any:
 - Emergency water Tank: Dumps a water source block to put you out if you are on fire. One use only.
 
 Helmet:
-Drill Helmet: Can drill through blocks above you. Uses a lot of power from canisters. everything except plating and tank
+- Drill Helmet: Can drill through blocks above you. Uses a lot of power from canisters. everything except plating and tank
 
 Chest:
-- Brass Wings: Tier 1 flight. Flight using hunger, can glide with shift without using power. Conflicts with 
-Jetpack and Wingpack
-- Jetpack: Tier 2 flight. Uses power from canisters, good at vertical flying, not as much horizontal. Conflicts with Wings and Wingpack
-- Brass Wingpack: Combination of the jetpack and wings, pretty much creative mode flight. Uses power from canisters and a high rate and can glide with shift without using power. Conflicts with Jetpack and Wingpack
 - Reactive Piston Plating: Like the Thorns enchant, but with knockback. Won't work on damage other than contact damage.
 - Aqualung: Breathing underwater
 - Drill Chest: Drill through blocks at chest height. Uses a lot of power from canisters. everything except plating and tank (and wings/jetpack/wingpack?)
@@ -46,4 +42,11 @@ Boots:
 - Stilts: Become three blocks tall. Good for water wading. Conflicts with all other boot modules
 - Drill Boots: Drill downwards. Activated/Deactivated using keybind. (Or Shift?) Uses a lot of power from canisters. everything except plating and tank
 
-**Currently 'assigned': Surseance**
+**Currently 'assigned': warlordjones + Surseance**
+
+#Flight
+Will no longer be modules of brass armor
+- Brass Wings: Tier 1 flight. Flight using hunger, can glide with shift without using power. Conflicts with 
+Jetpack and Wingpack
+- Jetpack: Tier 2 flight. Uses power from canisters, good at vertical flying, not as much horizontal. Conflicts with Wings and Wingpack
+- Brass Wingpack: Combination of the jetpack and wings, pretty much creative mode flight. Uses power from canisters and a high rate and can glide with shift without using power. Conflicts with Jetpack and Wingpack
