@@ -16,7 +16,6 @@ This page contains the features and changes planned for future versions of the m
 ***
 * [Vanity Item System] (https://github.com/BrassGoggledCoders/SteamCraft2/wiki/Vanity-Items)
 * Drop hammer multiblock, which can crush ores to dust and flatten ingots into plates.
-* Cryogenics
 
 **Features/Changes Planned for v1.0**
 ***
@@ -25,16 +24,17 @@ This page contains the features and changes planned for future versions of the m
 **Features planned for the near future**
 ***
 * Cast Iron Railing - basically cast iron bars
-* Slate which spawns underground, in both blue and black variants. Can be made into tiles, slabs, stairs and bricks.
+* Slate which spawns underground, in both blue, red and black variants. Can be made into polished slate, slabs, stairs and bricks.
 * 'Gauge pipes' that allow you to see the liquid inside.
 * Pistol variants of the current guns
 * Clockwork weapons, such as a clockwork pistol, rifle and a rapid fire weapon, similar to Terrara's minishark.
 
 **Planned features:**
 ***
+* Cryogenics
 * Retrogen?
 * Steampunk gatling turret!
-* Telsa coils, which can be used for wireless power transmission, and as a trap.
+* Telsa coils + van De Graph Generators, which can be used for wireless power transmission, and as a trap.
 * Things in Jars, such as organs and fluids. Also possibly insulated jars, which can store the lightning from a lightning rod, similar to Factorization's Leyden jar (and a lightning gun/electrified sword which use these jars as ammunition)
 * Thunderbird Mole like digging machines, which can dig both vertically and horizontally. Take a lot of steam power! 
 * Archimedes Cube - which can convert between all the power systems at a (by default) 10% loss, with different faces corresponding to different power systems.
@@ -42,7 +42,6 @@ This page contains the features and changes planned for future versions of the m
 * Minecart stuff: Clockwork Minecart, Golden Rail (Larklight style) and possibly a steam train like Railcraft.
 * Typewriters?
 * Deep pile carpet, in green red and gold.
-* Something to do with cryogenics.
 * Brass diving suits, and quartz/emerald ruins that spawn underwater to explore with them.
 * Pip-Boy type item.
 * Event: Lightning storms on Tesla's birthday.
