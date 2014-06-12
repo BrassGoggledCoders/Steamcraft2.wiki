@@ -3,7 +3,7 @@
 - Copper Pipe: Standard Fluid Pipe, transports steam/other fluids
 - Copper Tank: Standard Fluid Tank, stores steam/other fluids
 - Steam Furnace, and other machines: Use steam, to do things, such as smelt, in the case of the steam furnace
-- Compressor: Uses steam from internal tank to fill steam canisters, which can be used to power portable steam machines
+- Drop Hammer: Steampowered machine to smash ores into dust, and ingots into plates
 Essentially, steam is like other mod's power/energy systems.
 
 **Currently 'Assigned': Rongmario and decebaldecebal**
