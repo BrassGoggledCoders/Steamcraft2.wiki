@@ -1,7 +1,6 @@
 Developers & Credits:
 =====================
 _Coders:_
-* Surseance: leader(ish), programmer; speciality: 'Murican
 * warlordjones: author of the mod Steampunkery (which was merged into SC2), programmer; speciality: fancy, items/vanity system, lots 'n' lots of ideas, and breaking things
 * decebaldecebal: programmer; speciality: complicated tile entities, power systems, GUIs
 
