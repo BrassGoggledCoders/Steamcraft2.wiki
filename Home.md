@@ -6,7 +6,7 @@ An in-game guidebook for most, if not all, of the mod's content is being develop
 
 Getting Started
 ------
-[See here!](https://github.com/BrassGoggledCoders/SteamCraft2/wiki/Getting_Started)
+[See here!](https://github.com/BrassGoggledCoders/SteamCraft2/wiki/Getting-Started)
 Blocks
 ------
 For information on the blocks contained in this mod, please visit: [Blocks](https://github.com/BrassGoggledCoders/SteamCraft2/wiki/Blocks)
