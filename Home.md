@@ -4,6 +4,9 @@ Welcome to the official Steamcraft 2 wiki! Steamcraft 2 is the second iteration 
 
 An in-game guidebook for most, if not all, of the mod's content is being developed. For now, and after that point, this wiki will be updated and maintained as regularly as possible, especially since warlordjones' School forgot to block Github...(What else do you expect me to do in ICT lessons? - warlordjones)
 
+Getting Started
+------
+[See here!](https://github.com/BrassGoggledCoders/SteamCraft2/wiki/Getting_Started)
 Blocks
 ------
 For information on the blocks contained in this mod, please visit: [Blocks](https://github.com/BrassGoggledCoders/SteamCraft2/wiki/Blocks)
