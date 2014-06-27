@@ -19,3 +19,10 @@ The first aim of the beginning of the mod is to create a steam boiler, to create
 * Canister Recipe:
 ![Canister Recipe](http://i.imgur.com/INi7URI.png)
 
+# Part 2: Steam Utilisation
+* You may be wondering how to use this fancy new steam canister you just filled up.
+* There are currently two types of items that utilise steam canisters: The Steam tools, and (some of) the modes of flight available to you in this mod.
+* Lets start with the tools:
+![SteamSword Recipe](http://i.imgur.com/QAPvP6G.png)
+
+PAGE STILL WIP!
