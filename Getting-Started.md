@@ -13,4 +13,7 @@ The first aim of the beginning of the mod is to create a steam boiler, to create
 * The steam boiler is (currently) crafted like this:
 ![Boiler Recipe](http://i.imgur.com/cJ0ktCg.png)
 
-*
+* Place it down, right click and admire the fancy GUI :P Something to burn goes in the slot with the fire above it, and water buckets go in the slot with the water bucket outline, simple really. 
+* Now for the matter of getting steam out of the boiler. You can use a steam canister, in the one slot I didn't talk about, and it will fill up with steam and drain the boiler's internal tank. The canister can hold 10 buckets of steam.
+* Canister Recipe:
+![Canister Recipe](http://i.imgur.com/INi7URI.png)
