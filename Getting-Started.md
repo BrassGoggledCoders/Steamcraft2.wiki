@@ -1,3 +1,4 @@
+# Part 1: The Beginning - Steam Creation
 The first aim of the beginning of the mod is to create a steam boiler, to create steam from coal and water.
 
 * The first step in achieving this goal is to go looking for some of the four new metal ores in this mod. For brass, which you will need for the steam boiler, you need to find copper and zinc. Don't smelt these ores yet!
@@ -17,3 +18,4 @@ The first aim of the beginning of the mod is to create a steam boiler, to create
 * Now for the matter of getting steam out of the boiler. You can use a steam canister, in the one slot I didn't talk about, and it will fill up with steam and drain the boiler's internal tank. The canister can hold 10 buckets of steam.
 * Canister Recipe:
 ![Canister Recipe](http://i.imgur.com/INi7URI.png)
+
