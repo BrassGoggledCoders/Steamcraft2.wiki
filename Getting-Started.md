@@ -22,7 +22,6 @@ The first aim of the beginning of the mod is to create a steam boiler, to create
 # Part 2: Steam Utilisation
 * You may be wondering how to use this fancy new steam canister you just filled up.
 * There are currently two types of items that utilise steam canisters: The Steam tools, and (some of) the modes of flight available to you in this mod.
-* Lets start with the tools:
-![SteamSword Recipe](http://i.imgur.com/QAPvP6G.png)
-
-PAGE STILL WIP!
+* Lets start with the tools. Each of the tools consumes steam from canisters to perform the relevant action. For more information, see this page: [Steam-Powered Tools](https://github.com/BrassGoggledCoders/SteamCraft2/wiki/Steam-Tools)
+* Another type of tool which consumes steam is [Drills](https://github.com/BrassGoggledCoders/SteamCraft2/wiki/Drills)
+* The other main item which utilises steam is the steam jetpack. This is tier two in the three-tiered flight system available in this mod: [Flight System](https://github.com/BrassGoggledCoders/SteamCraft2/wiki/Flight)
