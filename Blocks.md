@@ -6,4 +6,5 @@ Machines
 
 Decorative/Storage
 ***
-* Metal Blocks. Mostly no special properties, except for etherium block, which is explosion resistant.
+* Metal Blocks - Mostly no special properties, except for etherium block, which is explosion resistant.
+* Engraved Blocks - created by right click on the mundane version of a block with a chisel.
