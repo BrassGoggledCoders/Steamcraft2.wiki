@@ -1,6 +1,7 @@
 ### Upcoming:
-- TODO: Pocket Watch Recipe
 - TODO: Port to 1.7.10
+- Turbine Block. Input steam, produces RF.
+- Electric Jars - like TEs capacitors, portable RF storage.
 
 ### Beta V1.1:
 - New Achievement for crafting an intake block
