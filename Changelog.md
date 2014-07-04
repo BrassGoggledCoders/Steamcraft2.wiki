@@ -4,7 +4,7 @@
 - Electric Jars - like TEs capacitors, portable RF storage.
 - Battery Block (Name pending) - RF storage. Insert electric jars to increase capacity.
 - Fix non-metal ores being hammerable into alloy powders
-- 
+- Ore hammering recipes use oredict
 
 ### Beta V1.1:
 - New Achievement for crafting an intake block
