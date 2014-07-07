@@ -1,0 +1,1 @@
+The Intake is similar to a Buildcraft Pump, or Thermal Expansion Aqueous Accumulator. When there is a water source block underneath the intake, it will generate water, consuming the source block every 10 seconds. The water produced is enough to keep a single boiler fully supplied.
