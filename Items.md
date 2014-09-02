@@ -1,14 +1,14 @@
 ***
 
 Weaponry:
-* [Ray Gun](www.github.com/BrassGoggledCoders/SteamCraft2/wiki/Ray-Gun)
-* [Shrinkray] (www.github.com/BrassGoggledCoders/SteamCraft2/wiki/Shrinkray)
-* [Flintlock Musket] (www.github.com/BrassGoggledCoders/SteamCraft2/wiki/Flintlock-Musket)
-* [Machlock Musket] (www.github.com/BrassGoggledCoders/SteamCraft2/wiki/Machlock-Musket)
-* [Percussion Cap Musket] (www.github.com/BrassGoggledCoders/SteamCraft2/wiki/Percussion-Cap-Musket)
-* [Flintlock Rifle] (www.github.com/BrassGoggledCoders/SteamCraft2/wiki/Flintlock-Rifle)
-* [Machlock Rifle] (www.github.com/BrassGoggledCoders/SteamCraft2/wiki/Machlock-Rifle)
-* [Percussion Cap Rifle] (www.github.com/BrassGoggledCoders/SteamCraft2/wiki/Percussion-Cap-Rifle)
+* [Ray Gun](Ray-Gun)
+* [Shrinkray] (Shrinkray)
+* [Flintlock Musket] (Flintlock-Musket)
+* [Machlock Musket] (Machlock-Musket)
+* [Percussion Cap Musket] (Percussion-Cap-Musket)
+* [Flintlock Rifle] (Flintlock-Rifle)
+* [Machlock Rifle] (Machlock-Rifle)
+* [Percussion Cap Rifle] (Percussion-Cap-Rifle)
 
 ***
 
@@ -27,5 +27,5 @@ Each electric drill consumes 400RF/block mined.
 
 Armour:
 * [Goggles] (Goggles)
-* [Obsidian Armor] (www.github.com/BrassGoggledCoders/Steamcraft/wiki/Obsidian-Armor)
-* [Etherium Armor] (www.github.com/BrassGoggledCoders/SteamCraft2/wiki/Etherium-Armor)
+* [Obsidian Armor] (Obsidian-Armor)
+* [Etherium Armor] (Etherium-Armor)
