@@ -26,6 +26,6 @@ Each electric drill consumes 400RF/block mined.
 ***
 
 Armour:
-* [Goggles] (www.github.com/BrassGoggledCoders/SteamCraft2/wiki/Goggles)
+* [Goggles] (Goggles)
 * [Obsidian Armor] (www.github.com/BrassGoggledCoders/Steamcraft/wiki/Obsidian-Armor)
 * [Etherium Armor] (www.github.com/BrassGoggledCoders/SteamCraft2/wiki/Etherium-Armor)
