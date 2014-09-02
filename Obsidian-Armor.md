@@ -1,0 +1,1 @@
+Obsidian armor is very protective, and has infinite durability, but is also very heavy! The armor causes you to sink in water when worn, and also applies a slowness III effect.
