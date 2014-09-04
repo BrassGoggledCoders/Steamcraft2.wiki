@@ -1,10 +1,17 @@
-### Upcoming:
-- Port to 1.7.10
-- Turbine Block. Input steam, produces RF.
-- Electric Jars - like TEs capacitors, portable RF storage.
-- Battery Block (Name pending) - RF storage. Insert electric jars to increase capacity.
-- Fix non-metal ores being hammerable into alloy powders
-- Ore hammering recipes use oredict
+### Beta v2.0:
+- port to MC 1.7.10
+- Tea!
+- RF-Compatible machines, such as tesla coils and lightning rods.
+- Portable RF Storage, in jars.
+- Monocles, used for showing information about blocks.
+- Pipes 'n' wires
+- Drills are now RF powered, with a handy charger block.
+- Fancy Lamps!
+- Pistols!
+- Better ore-dictionary compatibility.
+- Steam turbines!
+- More configurability!
+- Bugfixes and balancing
 
 ### Beta V1.1:
 - New Achievement for crafting an intake block
