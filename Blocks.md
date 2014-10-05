@@ -3,6 +3,7 @@ Machines
 * [Steam Boiler] (https://github.com/BrassGoggledCoders/SteamCraft2/wiki/Steam-Boiler)
 * [Bloomery] (https://github.com/BrassGoggledCoders/SteamCraft2/wiki/Bloomery)
 * [Intake] (https://github.com/BrassGoggledCoders/SteamCraft2/wiki/Intake)
+* [Tesla Coil] (Tesla-Coil)
 
 Decorative/Storage
 ***
