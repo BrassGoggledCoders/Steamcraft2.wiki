@@ -1,1 +1,1 @@
-< iframe title="YouTube video player" width="480" height="390" src="http://www.youtube.com/watch?v=TheVideoID?autoplay=1" frameborder="0" allowfullscreen>< /iframe>
+Uses 500RF/tick and 1000RF/damage to electrocute any living entity in a 5x5x5 area around it.
