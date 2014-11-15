@@ -14,3 +14,4 @@ _Testers/Other:_
 * Rongmario: support, possible alpha/beta tester (I had no time to commit, come on :P)
 * seanvanpelt2: alpha/beta tester
 * ClockwerkKaiser: Streamer who is hyped for the mod :+1: 
+* MrIbby: documenter/wiki manager
