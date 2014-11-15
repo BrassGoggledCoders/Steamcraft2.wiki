@@ -1,3 +1,5 @@
+New wiki being developed at http://sc2.wikia.com
+
 SteamCraft2 Wiki
 ***
 
