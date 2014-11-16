@@ -10,4 +10,4 @@ And the block's GUI looks like this:
 
 Iron ore goes in the top left slot, coal in the top right, and fuel in the bottom slot.
 
-The bloomery is actually a real life invention, check it out: [Wikipedia](http://en.wikipedia.org/wiki/Bloomery)
+The bloomery is actually a real life invention, check it out: [Wikipedia](https://en.wikipedia.org/wiki/Bloomery)
