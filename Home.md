@@ -1,5 +1,5 @@
 # New wiki being developed at http://sc2.wikia.com
-
+### Thanks for the attempted troll fix, but the <del> tags are intentional - warlordjones :)
 <del>SteamCraft2 Wiki
 ***
 
