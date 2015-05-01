@@ -1,4 +1,4 @@
-# New wiki being developed at http://sc2.wikia.com
+# New wiki being developed at http://ftb.gamepedia.com/Steamcraft2
 ### Thanks for the attempted troll fix, but the `<del>` tags are intentional - warlordjones :)
 <del>SteamCraft2 Wiki
 ***
