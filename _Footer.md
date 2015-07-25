@@ -1,1 +1,1 @@
-Wiki Under Development. Feel free to edit, unless you are a troll. Trolls are tasty.
+**Oudated wiki** Go here: [ftb.gamepedia.com/Steamcraft2](ftb.gamepedia.com/Steamcraft2)
